@@ -224,6 +224,17 @@
         "img": "/img/jimeng.svg",
         "link": "https://jimeng.jianying.com",
         "tags": ["免费", "国产"]
+      },
+      {
+        "id": "407",
+        "name": "Nexior",
+        "desc": "可自托管的开源 AI 工作台，在浏览器中用参考图编辑商品图和视觉稿，媒体 API 按量计费。",
+        "img": "/img/nexior.png",
+        "link": "https://github.com/AceDataCloud/Nexior",
+        "tags": [
+          "开源",
+          "付费"
+        ]
       }
     ]
   },
